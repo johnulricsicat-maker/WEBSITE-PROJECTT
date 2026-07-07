@@ -1,0 +1,291 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111;
+    color:#fff;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#000;
+    z-index:1000;
+}
+
+.logo{
+    font-size:35px;
+    font-weight:bold;
+    color:#ff9900;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ff9900;
+}
+
+/* ===========================
+   GENERAL SECTIONS
+=========================== */
+
+section{
+    min-height:100vh;
+    padding:120px 80px;
+    scroll-margin-top:90px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ===========================
+   HOME
+=========================== */
+
+.hero .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+}
+
+.left{
+    flex:1;
+}
+
+.left h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.left h1 span{
+    color:#ff9900;
+}
+
+.left h2{
+    color:#ff9900;
+    margin-bottom:20px;
+}
+
+.left p{
+    color:#bbb;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/* Typing Cursor */
+
+#typing::after{
+    content:"|";
+    animation:blink .8s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity:0;
+    }
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+
+    background:#ff9900;
+    color:#000;
+
+    text-decoration:none;
+    font-weight:bold;
+
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:translateY(-4px);
+}
+
+.secondary{
+    background:#222;
+    color:#ff9900;
+    border:2px solid #ff9900;
+}
+
+.secondary:hover{
+    background:#ff9900;
+    color:black;
+}
+
+/* ===========================
+   PROFILE IMAGE
+=========================== */
+
+.right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.right img{
+    width:350px;
+    height:350px;
+
+    object-fit:cover;
+    border-radius:50%;
+
+    border:6px solid #ff9900;
+
+    box-shadow:0 0 35px rgba(255,153,0,.5);
+}
+
+/* ===========================
+   SECTION TITLES
+=========================== */
+
+section h1{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:45px;
+    color:#ff9900;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    background:#222;
+    color:#ff9900;
+
+    padding:20px 40px;
+
+    border:2px solid #ff9900;
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+.card:hover{
+    background:#ff9900;
+    color:black;
+}
+
+/* ===========================
+   PROJECTS
+=========================== */
+
+.project{
+    width:320px;
+
+    background:#222;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    border:2px solid #333;
+
+    transition:.3s;
+}
+
+.project:hover{
+    border-color:#ff9900;
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(255,153,0,.4);
+}
+
+.project h3{
+    color:#ff9900;
+    margin-bottom:15px;
+}
+
+.project p{
+    color:#ccc;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+#contact p{
+    text-align:center;
+    margin:10px 0;
+    color:#ccc;
+    font-size:18px;
+}
+
+/* ===========================
+   SCROLL ANIMATION
+=========================== */
+
+.hidden{
+    opacity:0;
+    transform:translateY(80px);
+    transition:all 1s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+
+
